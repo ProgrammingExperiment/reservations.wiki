@@ -1,3 +1,3 @@
 # API Architecture
 
-# Diagrams
+## Diagrams
